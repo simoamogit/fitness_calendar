@@ -1,0 +1,27 @@
+
+> fitness-calendar-backend@1.0.0 dev
+> nodemon server.js
+
+[33m[nodemon] 3.1.10[39m
+[33m[nodemon] to restart at any time, enter `rs`[39m
+[33m[nodemon] watching path(s): *.*[39m
+[33m[nodemon] watching extensions: js,mjs,cjs,json[39m
+[32m[nodemon] starting `node server.js`[39m
+🚀 Server in esecuzione su porta 5000
+🔗 Health check: http://localhost:5000/api/health
+📡 API Base: http://localhost:5000/api
+✅ Connesso al database SQLite
+✅ Tabella routines verificata
+✅ Tabella user_stats verificata
+📅 Inviate 4 routine per 2025-8
+📅 Inviate 4 routine per 2025-8
+🗑️ Routine eliminata ID: 4
+🗑️ Routine eliminata ID: 2
+🗑️ Routine eliminata ID: 3
+🗑️ Routine eliminata ID: 1
+📅 Inviate 0 routine per 2025-9
+📅 Inviate 0 routine per 2025-8
+📅 Inviate 0 routine per 2025-7
+📅 Inviate 0 routine per 2025-8
+📅 Inviate 0 routine per 2025-7
+📅 Inviate 0 routine per 2025-8
